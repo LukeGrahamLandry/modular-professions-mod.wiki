@@ -2,10 +2,9 @@ Professions are defined by json files in the `modularprofessions` folder of your
 
 Each of these files will have one ProfessionDefinition object which must have the following keys:
 
-- `leveling`
-- [triggers](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki/Triggers-Field)
-- `unlocked`
-
+- [`leveling`](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki/Leveling-Field)
+- [`triggers`](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki/Triggers-Field)
+- [`unlocked`](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki/Unlocked-Field)
 
 ### ItemCollection(Type)
 
