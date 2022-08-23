@@ -29,5 +29,5 @@ A map of keys to values.
 A special type of object defined by Modular Professions. An ItemCollection describes a group of registry items (Type could be blocks, items, entity types). These will be used in other data types described in this wiki. 
 
 - A specific registered object is referenced by its registry name. For example, `"minecraft:apple"` or `"minecraft:zombie"`
-- A tag is referenced by prefixing its registry name with a hashtag. For example, `"#minecraft:sapplings"` or `"#forge:chests"`
+- A tag is referenced by prefixing its registry name with a hashtag. [list of vanilla tags](https://github.com/InventivetalentDev/minecraft-assets/tree/1.18.2/data/minecraft/tags). For example, `"#minecraft:sapplings"` or `"#forge:chests"`
 - All entries in a mod are referenced by just its mod id. For example, `"botania"`
