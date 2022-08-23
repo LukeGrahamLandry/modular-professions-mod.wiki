@@ -1,0 +1,17 @@
+Professions are defined by json files in the `modularprofessions` folder of your data packs. 
+
+Each of these files will have one ProfessionDefinition object which must have the following keys:
+
+- `leveling`
+- [triggers](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki/Triggers-Field)
+- `unlocked`
+
+
+### ItemCollection(Type)
+
+An ItemCollection describes a group of registry items (Type could be blocks, items, entity types). 
+These will be used in other data types. 
+
+- A specific registered object is referenced by its registry name. For example, `"minecraft:apple"` or `"minecraft:zombie"`
+- A tag is referenced by prefixing its registry name with a hashtag. For example, `"#minecraft:sapplings"` or `"#forge:chests"`
+- All entries in a mod are referenced by just its mod id. For example, `"botania"`
