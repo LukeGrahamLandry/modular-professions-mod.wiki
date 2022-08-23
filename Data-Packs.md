@@ -1,10 +1,12 @@
-Professions are defined by json files in the `modularprofessions` folder of your data packs. 
+See [the Minecraft wiki](https://minecraft.fandom.com/wiki/Data_pack) to learn about the structure of basic data packs Professions are defined by json files in the `modularprofessions` folder of your data packs. 
 
-Each of these files will have one ProfessionDefinition object which must have the following keys:
+Each of these files will have one ProfessionDefinition object which must have the following keys, click one to learn about its format. 
 
 - [`leveling`](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki/Leveling-Field)
 - [`triggers`](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki/Triggers-Field)
 - [`unlocked`](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki/Unlocked-Field)
+
+See [example profession json files](https://github.com/LukeGrahamLandry/modular-professions-mod/tree/forge-1.18/src/main/resources/data/modularprofessions/modularprofessions)
 
 ## Json Types
 
