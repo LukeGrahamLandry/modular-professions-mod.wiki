@@ -6,10 +6,27 @@ Each of these files will have one ProfessionDefinition object which must have th
 - [`triggers`](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki/Triggers-Field)
 - [`unlocked`](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki/Unlocked-Field)
 
+## Json Types
+
+### Object
+
+A map of keys to values. 
+
+```
+{
+   "name": "Luke",
+   "age": 19,
+   "favourite fruits": ["lemons", "apples", "mangos"],
+   "downloads": {
+      "torcherino": 2742128,
+      "mimic-mod": 76142
+   }
+}
+```
+
 ### ItemCollection(Type)
 
-An ItemCollection describes a group of registry items (Type could be blocks, items, entity types). 
-These will be used in other data types. 
+A special type of object defined by Modular Professions. An ItemCollection describes a group of registry items (Type could be blocks, items, entity types). These will be used in other data types described in this wiki. 
 
 - A specific registered object is referenced by its registry name. For example, `"minecraft:apple"` or `"minecraft:zombie"`
 - A tag is referenced by prefixing its registry name with a hashtag. For example, `"#minecraft:sapplings"` or `"#forge:chests"`
