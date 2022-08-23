@@ -1,4 +1,4 @@
-The unlocked field is a list of UnlockedGroupDefinitions. Each entry describes which things are unlocked at that level in the profession. 
+The `unlocked field is a list of UnlockedGroupDefinitions. Each entry describes which things are unlocked at that level in the profession. 
 
 Each UnlockedGroupDefinition may have the following keys. 
 
