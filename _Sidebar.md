@@ -1,0 +1,5 @@
+- [Home](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki)
+- [Data Packs](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki/Data-Packs)
+   - [`leveling` Field](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki/Leveling-Field)
+   - [`triggers` Field](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki/Triggers-Field)
+   - [`unlocked` Field](https://github.com/LukeGrahamLandry/modular-professions-mod/wiki/Unlocked-Field)
